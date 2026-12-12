@@ -22,8 +22,8 @@ export default defineConfig({
   adapter: netlify(),
   fonts: [
     {
-      provider: fontProviders.google(),
       name: "Karla",
+      provider: fontProviders.google(),
       cssVariable: "--font-karla",
       weights: [200, 400, 700],
       styles: ["normal"],
